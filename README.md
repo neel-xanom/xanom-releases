@@ -1,3 +1,3 @@
-# Xanom Releases
+# agmux Releases
 
-Public release binaries for Xanom. Used by the auto-updater.
+A public repository storing all current and past releases of agmux. You may also submit issues to this repo.
